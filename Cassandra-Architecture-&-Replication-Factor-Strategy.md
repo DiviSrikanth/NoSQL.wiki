@@ -8,6 +8,7 @@ Cassandra stores data on different nodes with a peer to peer distributed fashion
 
 All the nodes exchange information with each other using Gossip protocol. Gossip is a protocol in Cassandra by which nodes can communicate with each other.
 
+****Features available in Cassandra Database:
 * Massively Scalable Architecture: Cassandra has a masterless design where all nodes are at the same level which provides operational simplicity and easy scale out.
 * Masterless Architecture: Data can be written and read on any node.
 * Linear Scale Performance: As more nodes are added, the performance of Cassandra increases.
@@ -20,3 +21,10 @@ All the nodes exchange information with each other using Gossip protocol. Gossip
 * Data Compression: Cassandra can compress up to 80% data without any overhead.
 * Cassandra Query language: Cassandra provides query language that is similar like SQL language. It makes very easy for relational database developers moving from relational database to Cassandra.
 
+****Components in Cassandra
+1. Nodes: The basic component of Cassandra is Node the place where data is stored.
+2. Data Center: A collection of nodes are called data center. Many nodes are categorized as a data center.
+3. Cluster: The cluster is the collection of many data centers.
+4. Commit Log: Every write operation is written to Commit Log. Commit log is used for crash recovery.
+5. Mem-table: After data written in Commit log, data is written in Mem-table. Data is written in Mem-table temporarily.
+6. SSTable: When Mem-table reaches a certain threshold, data is flushed to an SSTable disk file.
