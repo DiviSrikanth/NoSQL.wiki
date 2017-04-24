@@ -9,8 +9,8 @@ The primary objective of a NoSQL database is to have : simplicity of design, hor
 NoSQL databases include MongoDB, HBase, and Cassandra.
 
 Nosql Database Vs Relational databases [Here are the differences between relation databases and NoSQL databases.]
-***
 
+***
 Relational Database	                              
 ***
 
@@ -25,6 +25,7 @@ Transactions written in one location
 Gives read scalability	                              
 Deployed in vertical fashion	                      
 
+***
 NoSQL Database
 ***
 Handles data coming in high velocity
