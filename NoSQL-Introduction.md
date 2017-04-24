@@ -16,6 +16,8 @@ Here are the differences between relation databases and NoSQL databases in a tab
 
 Relational Database	                              NoSQL Database
 ===================                                   ==============
+***
+
 Handles data coming in low velocity	              Handles data coming in high velocity
 Data arrive from one or few locations	              Data arrive from many locations
 Manages structured data	                              Manages structured unstructured and semi-structured data.
