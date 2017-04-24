@@ -3,7 +3,7 @@ These databases are schema-free, support easy replication, have simple API, even
 The primary objective of a NoSQL database is to have : simplicity of design, horizontal scaling, and fine control over availability.
 Supports very simple query language. No fixed schema. Support Unstructured Database to be more flexible.
 
-NoSQL databases include MongoDB, HBase, and Cassandra.
+NoSQL databases include MongoDB, Cassandra, and HBase.
 
 MongoDB - Document Oriented Database (Data is in Binary Serial Object Notation Format similar to JSON format)
 > Document Oriented Databases are a relatively new type of data store which organizes data radically different than your traditional SQL store. Rather than storing items in a variety of tables, document databases like MongoDB store data in 'documents' which wholly describe an entire entity in your application.
