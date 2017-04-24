@@ -1,3 +1,16 @@
 Apache Cassandra is highly scalable, distributed and high-performance NoSQL database. Cassandra is designed to handle a huge amount of data.
 
 Cassandra handles the huge amount of data with its distributed architecture. Data is placed on different machines with more than one replication factor that provides high availability and no single point of failure.
+
+* Massively Scalable Architecture: Cassandra has a masterless design where all nodes are at the same level which provides operational simplicity and easy scale out.
+* Masterless Architecture: Data can be written and read on any node.
+* Linear Scale Performance: As more nodes are added, the performance of Cassandra increases.
+* No Single point of failure: Cassandra replicates data on different nodes that ensures no single point of failure.
+* Fault Detection and Recovery: Failed nodes can easily be restored and recovered.
+* Flexible and Dynamic Data Model: Supports datatypes with Fast writes and reads.
+* Data Protection: Data is protected with commit log design and build in security like backup and restore mechanisms.
+* Tunable Data Consistency: Support for strong data consistency across distributed architecture.
+* Multi Data Center Replication: Cassandra provides feature to replicate data across multiple data center.
+* Data Compression: Cassandra can compress up to 80% data without any overhead.
+* Cassandra Query language: Cassandra provides query language that is similar like SQL language. It makes very easy for relational database developers moving from relational database to Cassandra.
+
