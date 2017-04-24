@@ -28,3 +28,8 @@ All the nodes exchange information with each other using Gossip protocol. Gossip
 4. Commit Log: Every write operation is written to Commit Log. Commit log is used for crash recovery.
 5. Mem-table: After data written in Commit log, data is written in Mem-table. Data is written in Mem-table temporarily.
 6. SSTable: When Mem-table reaches a certain threshold, data is flushed to an SSTable disk file.
+
+**Data Replication in Cassandra**
+Data is replicated to provide backup when storage is down in any of the nodes and assure no single point of failure.
+Cassandra places replicated data on different nodes based on two factors: **Replication Strategy** and **Replication Factor**.
+
