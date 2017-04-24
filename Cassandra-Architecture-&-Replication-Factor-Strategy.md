@@ -32,4 +32,6 @@ All the nodes exchange information with each other using Gossip protocol. Gossip
 **Data Replication in Cassandra**
 Data is replicated to provide backup when storage is down in any of the nodes and assure no single point of failure.
 Cassandra places replicated data on different nodes based on two factors: **Replication Strategy** and **Replication Factor**.
+The next Replica is determined by Replication Strategy and Total number of Replica on different nodes is determined by Replication Factor. One Replication Factor means there is single copy of the data, while 3 Replication Factor means three copies of data available in three different nodes. For no single point of failure replication factor should be 3.
 
+There are 2 kinds of Replication Strategies: **SimpleStrategy** and **NetworkTopologyStrategy** 
