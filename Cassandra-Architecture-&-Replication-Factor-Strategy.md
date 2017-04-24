@@ -1,6 +1,12 @@
 Apache Cassandra is highly scalable, distributed and high-performance NoSQL database. Cassandra is designed to handle a huge amount of data.
 
-Cassandra handles the huge amount of data with its distributed architecture. Data is placed on different machines with more than one replication factor that provides high availability and no single point of failure.
+Cassandra handles the huge amount of data with its distributed architecture. Data is placed on multiple nodes with more than one replication factor that provides high availability and no single point of failure.
+
+The reason for this kind of Cassandra’s architecture was that the hardware failure can occur at any time. Any node can be down. In case of failure data stored in another node can be used. Hence, Cassandra is designed with its distributed architecture.
+
+Cassandra stores data on different nodes with a peer to peer distributed fashion architecture.
+
+All the nodes exchange information with each other using Gossip protocol. Gossip is a protocol in Cassandra by which nodes can communicate with each other.
 
 * Massively Scalable Architecture: Cassandra has a masterless design where all nodes are at the same level which provides operational simplicity and easy scale out.
 * Masterless Architecture: Data can be written and read on any node.
