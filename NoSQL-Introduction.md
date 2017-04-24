@@ -15,7 +15,6 @@ Nosql Database Vs Relational databases
 Here are the differences between relation databases and NoSQL databases in a tabular format.
 
 Relational Database	                              NoSQL Database
-===================                                   ==============
 ***
 
 Handles data coming in low velocity	              Handles data coming in high velocity
