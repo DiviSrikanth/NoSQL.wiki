@@ -35,3 +35,5 @@ Cassandra places replicated data on different nodes based on two factors: **Repl
 The next Replica is determined by Replication Strategy and Total number of Replica on different nodes is determined by Replication Factor. One Replication Factor means there is single copy of the data, while 3 Replication Factor means three copies of data available in three different nodes. For no single point of failure replication factor should be 3.
 
 There are 2 kinds of Replication Strategies: **SimpleStrategy** and **NetworkTopologyStrategy** 
+**SimpleStrategy** is used when there is single data center and places the first replica data on the node selected by the partitioner. Then remaining data is placed clock wise direction in the node ring.
+**NetworkTopologyStrategy** is used where then are 2 or more data centers. The replicas are stored in each data centers separately in clockwise direction until reaches the first node of another data center.
